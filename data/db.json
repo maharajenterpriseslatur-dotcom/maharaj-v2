@@ -2229,7 +2229,7 @@
   {
     "id": 42,
     "company": "NULIFE",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/nulife.png",
     "items": [
       {
         "name": "EXAM GLOVES (MEDIUM)",
@@ -2261,7 +2261,7 @@
   {
     "id": 43,
     "company": "ONE DRIP",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/onedrip.png",
     "items": [
       {
         "name": "DNS 250ML (ONEDRIP)",
@@ -2467,7 +2467,7 @@
   {
     "id": 46,
     "company": "POLYMED",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/polymed.png",
     "items": [
       {
         "name": "3 WAY (COCK)",
@@ -2674,7 +2674,7 @@
   {
     "id": 47,
     "company": "RANBAXY",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/ranbaxy.png",
     "items": [
       {
         "name": "OFRAMAX FORTE 1.5GM INJ",
@@ -2691,7 +2691,7 @@
   {
     "id": 48,
     "company": "RELIANCE LIFE SCIENCES",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/reliance.png",
     "items": [
       {
         "name": "ALBUREL 20% 100ML",
@@ -2703,7 +2703,7 @@
   {
     "id": 49,
     "company": "ROMSONS",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/romsons.png",
     "items": [
       {
         "name": "CVP MANOMETER",
@@ -2832,7 +2832,7 @@
   {
     "id": 51,
     "company": "SAMARTH LIFE SCIENCES PVT.LTD",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/samarth.png",
     "items": [
       {
         "name": "ADRENOR 2ML INJ",
@@ -2864,7 +2864,7 @@
   {
     "id": 52,
     "company": "TYNOR",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/tynor.png",
     "items": [
       {
         "name": "ANKLE BINDER LARGE",
@@ -3011,7 +3011,7 @@
   {
     "id": 53,
     "company": "V D SAFE",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/vdsafe.png",
     "items": [
       {
         "name": "BIPAP MASK-L (VENTED)",
@@ -3078,7 +3078,7 @@
   {
     "id": 54,
     "company": "ALKEM",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/alkem.png",
     "items": [
       {
         "name": "CLAVAM 625 MG TAB",
@@ -3115,7 +3115,7 @@
   {
     "id": 55,
     "company": "FOURRTS",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/fourrts.png",
     "items": [
       {
         "name": "NEFROSAVE TAB",
@@ -3127,7 +3127,7 @@
   {
     "id": 56,
     "company": "HETERO HEALTHCARE",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/hetero.png",
     "items": [
       {
         "name": "RIFGURD 400",
@@ -3139,7 +3139,7 @@
   {
     "id": 57,
     "company": "IPCA",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/ipca.png",
     "items": [
       {
         "name": "ZERODOL SP TAB",
@@ -3151,7 +3151,7 @@
   {
     "id": 58,
     "company": "JANSSEN",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/janssen.png",
     "items": [
       {
         "name": "ULTRACET TAB",
@@ -3163,7 +3163,7 @@
   {
     "id": 59,
     "company": "MACLEODS PHARMA",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/macleods.png",
     "items": [
       {
         "name": "DEFCORT 6MG TAB",
@@ -3187,7 +3187,7 @@
   {
     "id": 61,
     "company": "SUNPHARMA",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/sunpharma.png",
     "items": [
       {
         "name": "PANTOCID 40MG TAB",
@@ -3204,7 +3204,7 @@
   {
     "id": 62,
     "company": "TROIKAA SPECTRA",
-    "logo": "",
+    "logo": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/assets/troikaa.png",
     "items": [
       {
         "name": "DYNAPAR AQ INJ 1ML",

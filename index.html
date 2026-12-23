@@ -87,8 +87,45 @@
       border-radius: 10px;
       padding: 12px;
     }
+    button.stat-action {
+      width: 100%;
+      color: inherit;
+      text-align: left;
+      font: inherit;
+    }
+    button.stat-action:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: #26364d;
+    }
+    button.stat-action:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
     .stat .num { font-size: 1.4rem; font-weight: 700; color: var(--accent); }
     .stat .lbl { font-size: 0.8rem; color: var(--muted); }
+    .item-details {
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .item-details[hidden] { display: none; }
+    .item-details-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .item-details-header h2 { margin: 0; font-size: 1rem; }
+    .item-details ul {
+      margin: 0;
+      padding-left: 22px;
+      max-height: 260px;
+      overflow: auto;
+    }
+    .item-details li { padding: 4px 0; }
     .log {
       background: #020617;
       border: 1px solid var(--border);
@@ -138,18 +175,33 @@
       <button id="mergeBtn" disabled>Merge &amp; Update JSON</button>
       <button id="downloadBtn" disabled>Download Updated JSON</button>
       <button id="copyBtn" class="secondary" disabled>Copy JSON</button>
-      <label style="display:flex;align-items:center;gap:6px;font-size:0.9rem;color:var(--muted);">
-        <input type="checkbox" id="strictPacking" />
-        Match duplicates by name + packing (unchecked = name only)
-      </label>
+      <span style="font-size:0.9rem;color:var(--muted);">
+        Duplicate rule: same name + packing within a company
+      </span>
     </div>
 
     <div class="stats">
       <div class="stat"><div class="num" id="sCompanies">0</div><div class="lbl">Total Companies</div></div>
       <div class="stat"><div class="num" id="sNewCompanies">0</div><div class="lbl">New Companies Added</div></div>
-      <div class="stat"><div class="num" id="sNewItems">0</div><div class="lbl">New Items Added</div></div>
-      <div class="stat"><div class="num" id="sSkipped">0</div><div class="lbl">Duplicates Skipped</div></div>
+      <button type="button" class="stat stat-action" id="showNewItems" aria-controls="itemDetails" disabled>
+        <div class="num" id="sNewItems">0</div><div class="lbl">New Items Added (click to view)</div>
+      </button>
+      <button type="button" class="stat stat-action" id="showDuplicates" aria-controls="itemDetails" disabled>
+        <div class="num" id="sSkipped">0</div><div class="lbl">Duplicates Skipped (click to view)</div>
+      </button>
+      <button type="button" class="stat stat-action" id="showNotInExcel" aria-controls="itemDetails" disabled>
+        <div class="num" id="sNotInExcel">0</div><div class="lbl">Existing Items Not in Excel (click to view)</div>
+      </button>
     </div>
+    <p class="hint" id="comparisonSummary">Merge comparison will appear here.</p>
+
+    <section class="item-details" id="itemDetails" aria-live="polite" hidden>
+      <div class="item-details-header">
+        <h2 id="itemDetailsTitle"></h2>
+        <button type="button" class="secondary" id="closeItemDetails">Close</button>
+      </div>
+      <ul id="itemDetailsList"></ul>
+    </section>
 
     <div class="log" id="logBox">Ready. Upload both files to begin.</div>
     <textarea id="outputJson" placeholder="Merged JSON preview will appear here..."></textarea>
@@ -176,6 +228,9 @@
     let existingJson = null;
     let excelRows = null;
     let mergedResult = null;
+    let newlyAddedItems = [];
+    let skippedDuplicates = [];
+    let existingItemsNotInExcel = [];
 
     const jsonFileInput = document.getElementById("jsonFile");
     const excelFileInput = document.getElementById("excelFile");
@@ -184,6 +239,41 @@
     const copyBtn = document.getElementById("copyBtn");
     const logBox = document.getElementById("logBox");
     const outputJson = document.getElementById("outputJson");
+    const itemDetails = document.getElementById("itemDetails");
+    const itemDetailsTitle = document.getElementById("itemDetailsTitle");
+    const itemDetailsList = document.getElementById("itemDetailsList");
+    const showNewItems = document.getElementById("showNewItems");
+    const showDuplicates = document.getElementById("showDuplicates");
+    const showNotInExcel = document.getElementById("showNotInExcel");
+
+    function showItemDetails(title, items) {
+      itemDetailsTitle.textContent = `${title} (${items.length})`;
+      itemDetailsList.replaceChildren();
+
+      for (const item of items) {
+        const row = document.createElement("li");
+        row.textContent = `${item.name} | ${item.packing} — ${item.company}`;
+        itemDetailsList.appendChild(row);
+      }
+
+      itemDetails.hidden = false;
+    }
+
+    showNewItems.addEventListener("click", () => {
+      showItemDetails("New items added", newlyAddedItems);
+    });
+
+    showDuplicates.addEventListener("click", () => {
+      showItemDetails("Duplicate items skipped", skippedDuplicates);
+    });
+
+    showNotInExcel.addEventListener("click", () => {
+      showItemDetails("Existing items not found in Excel", existingItemsNotInExcel);
+    });
+
+    document.getElementById("closeItemDetails").addEventListener("click", () => {
+      itemDetails.hidden = true;
+    });
 
     function log(msg) {
       logBox.textContent += (logBox.textContent ? "\n" : "") + msg;
@@ -311,19 +401,39 @@
 
     mergeBtn.addEventListener("click", () => {
       logBox.textContent = "";
-      const strictPacking = document.getElementById("strictPacking").checked;
+      newlyAddedItems = [];
+      skippedDuplicates = [];
+      existingItemsNotInExcel = [];
+      itemDetails.hidden = true;
 
-      // Deep clone existing JSON without mutating uploaded state
-      const result = existingJson.map((comp) => ({
-        id: comp.id,
-        company: comp.company,
-        logo: comp.logo || "",
-        items: (comp.items || []).map((it) => ({
-          name: it.name,
-          packing: it.packing,
-          image: it.image || ""
-        }))
-      }));
+      // Deep clone existing JSON and remove exact normalized duplicates
+      // within each company using name + packing as the duplicate key.
+      const result = existingJson.map((comp) => {
+        const seenExisting = new Set();
+        const uniqueItems = [];
+
+        for (const it of (comp.items || [])) {
+          const name = String(it.name || "").replace(/\s+/g, " ").trim();
+          const packing = String(it.packing || "").replace(/\s+/g, " ").trim();
+          if (!name) continue;
+
+          const sig = `${normKey(name)}|${normKey(packing)}`;
+          if (seenExisting.has(sig)) continue;
+          seenExisting.add(sig);
+          uniqueItems.push({
+            name,
+            packing,
+            image: it.image || ""
+          });
+        }
+
+        return {
+          id: comp.id,
+          company: comp.company,
+          logo: comp.logo || "",
+          items: uniqueItems
+        };
+      });
 
       let maxId = result.reduce((m, c) => Math.max(m, Number(c.id) || 0), 0);
       const companyIndex = new Map();
@@ -332,6 +442,34 @@
       });
 
       const parsedGroups = parseExcelCatalog(excelRows);
+      const incomingByCompany = new Map(
+        [...parsedGroups.entries()].map(([company, items]) => [
+          normKey(canonicalCompany(company)),
+          new Set(items.map((item) => `${normKey(item.name)}|${normKey(item.packing)}`))
+        ])
+      );
+      let existingItemsInExcel = 0;
+      const countedExistingItems = new Set();
+      for (const comp of existingJson) {
+        const company = canonicalCompany(comp.company);
+        const incoming = incomingByCompany.get(normKey(company)) || new Set();
+        for (const item of (comp.items || [])) {
+          const name = String(item.name || "").replace(/\s+/g, " ").trim();
+          const packing = String(item.packing || "").replace(/\s+/g, " ").trim();
+          if (!name) continue;
+
+          const sig = `${normKey(company)}|${normKey(name)}|${normKey(packing)}`;
+          if (countedExistingItems.has(sig)) continue;
+          countedExistingItems.add(sig);
+
+          if (incoming.has(`${normKey(name)}|${normKey(packing)}`)) {
+            existingItemsInExcel += 1;
+          } else {
+            existingItemsNotInExcel.push({ name, packing, company });
+          }
+        }
+      }
+
       let newCompanies = 0;
       let newItems = 0;
       let skipped = 0;
@@ -359,26 +497,28 @@
 
         const targetItems = result[cIdx].items;
         const seen = new Set(
-          targetItems.map((it) =>
-            strictPacking ? `${normKey(it.name)}|${normKey(it.packing)}` : normKey(it.name)
-          )
+          targetItems.map((it) => `${normKey(it.name)}|${normKey(it.packing)}`)
         );
 
         for (const item of incomingItems) {
-          const sig = strictPacking
-            ? `${normKey(item.name)}|${normKey(item.packing)}`
-            : normKey(item.name);
+          const name = String(item.name || "").replace(/\s+/g, " ").trim();
+          const packing = String(item.packing || "").replace(/\s+/g, " ").trim();
+          if (!name) continue;
+
+          const sig = `${normKey(name)}|${normKey(packing)}`;
 
           if (seen.has(sig)) {
             skipped += 1;
+            skippedDuplicates.push({ name, packing, company: compName });
             continue;
           }
           seen.add(sig);
           targetItems.push({
-            name: item.name,
-            packing: item.packing,
+            name,
+            packing,
             image: ""
           });
+          newlyAddedItems.push({ name, packing, company: compName });
           newItems += 1;
         }
       }
@@ -391,6 +531,15 @@
       document.getElementById("sNewCompanies").textContent = String(newCompanies);
       document.getElementById("sNewItems").textContent = String(newItems);
       document.getElementById("sSkipped").textContent = String(skipped);
+      document.getElementById("sNotInExcel").textContent = String(existingItemsNotInExcel.length);
+      const existingUniqueCount = existingItemsInExcel + existingItemsNotInExcel.length;
+      document.getElementById("comparisonSummary").textContent =
+        `Existing JSON items: ${existingUniqueCount} = ${existingItemsInExcel} found in Excel + ` +
+        `${existingItemsNotInExcel.length} not found in Excel. Duplicate count is Excel rows skipped, ` +
+        `including repeated rows in the spreadsheet.`;
+      showNewItems.disabled = false;
+      showDuplicates.disabled = false;
+      showNotInExcel.disabled = false;
 
       log(`Done. Companies: ${result.length}, New companies: ${newCompanies}, New items: ${newItems}, Duplicates skipped: ${skipped}.`);
       downloadBtn.disabled = false;

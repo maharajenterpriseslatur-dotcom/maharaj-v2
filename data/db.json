@@ -150,6 +150,31 @@
         "name": "CETAPHIL SUN SPF",
         "packing": "50ML",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/CETAPHIL_SUN_SPF_50_50ml.png"
+      },
+      {
+        "name": "CETAPHIL BAR 75GM",
+        "packing": "75GM",
+        "image": ""
+      },
+      {
+        "name": "CETAPHIL DAM 50GM",
+        "packing": "50GM",
+        "image": ""
+      },
+      {
+        "name": "CETAPHIL HYDRATING FOAM CLEANSER",
+        "packing": "236ML",
+        "image": ""
+      },
+      {
+        "name": "CETAPHIL MOISTURISING LOTION 100ML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "CETAPHIL MOISTURISING LOTION 118 ML",
+        "packing": "118ML",
+        "image": ""
       }
     ]
   },
@@ -367,6 +392,16 @@
         "name": "TAB LUKOL",
         "packing": "1 PCS",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/TAB_LUKOL_1_PCS.png"
+      },
+      {
+        "name": "HIM BABY LOTION 1OOML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "HIM BABY LOTION 50ML 5+1",
+        "packing": "50 ML",
+        "image": ""
       }
     ]
   },
@@ -634,6 +669,26 @@
         "name": "NEKO DAILY HYG SOAP",
         "packing": "100 GM",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/NEKO_DAILY_HYG_SOAP_100GM.png"
+      },
+      {
+        "name": "LC FACE WASH BRIGHTENING 50ML",
+        "packing": "50ML",
+        "image": ""
+      },
+      {
+        "name": "LC FACE WASH OIL CONTROL 50ML",
+        "packing": "50ML",
+        "image": ""
+      },
+      {
+        "name": "LITTLES GT XL6",
+        "packing": "XL-6",
+        "image": ""
+      },
+      {
+        "name": "LITTLES JUMBO PANT XL (24)",
+        "packing": "24",
+        "image": ""
       }
     ]
   },
@@ -661,6 +716,11 @@
         "name": "VENUSIA MAX LOTION 300ML",
         "packing": "1 S",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/VENUSIA_MAX_LOTION_300ML.png"
+      },
+      {
+        "name": "VENUSIA SOFT+LOTION",
+        "packing": "100ML",
+        "image": ""
       }
     ]
   },
@@ -683,6 +743,31 @@
         "name": "ORS LIQUID ORANGE",
         "packing": "200ML",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/ORS_LIQUID_ORANGE_200ML.png"
+      },
+      {
+        "name": "AZEE 500MG",
+        "packing": "5TAB",
+        "image": ""
+      },
+      {
+        "name": "BUDECORT 0.5 RESPULES",
+        "packing": "2ML",
+        "image": ""
+      },
+      {
+        "name": "DEXACIP 1NJ 2ML",
+        "packing": "2ML",
+        "image": ""
+      },
+      {
+        "name": "DUOLIN 3 RESPULE",
+        "packing": "3ML",
+        "image": ""
+      },
+      {
+        "name": "IBUGESIC PLUS SYP 100ML",
+        "packing": "100ML",
+        "image": ""
       }
     ]
   },
@@ -772,6 +857,41 @@
         "name": "MOMATE S OINTMENT",
         "packing": "20 GM",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/MOMATE_S_OINTMENT_20GM.png"
+      },
+      {
+        "name": "CANDID B CREAM",
+        "packing": "10GM",
+        "image": ""
+      },
+      {
+        "name": "CANDID B CREAM 20GM",
+        "packing": "20GM",
+        "image": ""
+      },
+      {
+        "name": "CANDID B LOTION 30ML",
+        "packing": "30ML",
+        "image": ""
+      },
+      {
+        "name": "CANDID CREAM 30GM",
+        "packing": "30GM",
+        "image": ""
+      },
+      {
+        "name": "CANDID MOUTH PAINT",
+        "packing": "20ML",
+        "image": ""
+      },
+      {
+        "name": "CANDID POWDER 120GM",
+        "packing": "120GM",
+        "image": ""
+      },
+      {
+        "name": "CANDIDI POWDER 60GM",
+        "packing": "60GM",
+        "image": ""
       }
     ]
   },
@@ -893,6 +1013,16 @@
         "name": "MILDY SHAMPOO",
         "packing": "100 ML",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/MILDY_SHAMPOO_100ml.png"
+      },
+      {
+        "name": "RENOCEL 10000 INJ",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "RENOCEL 4000 INJ",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
@@ -971,6 +1101,11 @@
         "name": "ETHIGLO SOAP 75GM",
         "packing": "1 S",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/ETHIGLO_SOAP_75GM.png"
+      },
+      {
+        "name": "ETHISUN SUNSCREEN",
+        "packing": "100GM",
+        "image": ""
       }
     ]
   },
@@ -998,6 +1133,21 @@
         "name": "SOFTVION SYRUP",
         "packing": "170ML",
         "image": ""
+      },
+      {
+        "name": "ADICAST-LM TAB",
+        "packing": "10TAB",
+        "image": ""
+      },
+      {
+        "name": "SUNVION-D CAP",
+        "packing": "4 CAP",
+        "image": ""
+      },
+      {
+        "name": "TRYVION-D TAB",
+        "packing": "10TAB",
+        "image": ""
       }
     ]
   },
@@ -1009,6 +1159,11 @@
       {
         "name": "ICIKINASE 15LAC INJ",
         "packing": "EACH",
+        "image": ""
+      },
+      {
+        "name": "KENACORT 40 INJ",
+        "packing": "1ML",
         "image": ""
       }
     ]
@@ -1031,6 +1186,16 @@
       {
         "name": "SPIRIT 25% DOC",
         "packing": "400ML",
+        "image": ""
+      },
+      {
+        "name": "HYDROGEN 100ML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "SURGEON CAP",
+        "packing": "1",
         "image": ""
       }
     ]
@@ -1156,6 +1321,56 @@
         "name": "THIACAN 200 INJ",
         "packing": "2ML",
         "image": ""
+      },
+      {
+        "name": "AXOCID 1GM INJ",
+        "packing": "1GM",
+        "image": ""
+      },
+      {
+        "name": "BUDECIL RESPULES",
+        "packing": "2ML",
+        "image": ""
+      },
+      {
+        "name": "CLINDA 600MG INJ",
+        "packing": "600MG",
+        "image": ""
+      },
+      {
+        "name": "CYCLOSTIN 500 INJ",
+        "packing": "EACH",
+        "image": ""
+      },
+      {
+        "name": "FEROGLEN 5ML INJ",
+        "packing": "5ML",
+        "image": ""
+      },
+      {
+        "name": "LACOSTIN INJ 20ML",
+        "packing": "20ML",
+        "image": ""
+      },
+      {
+        "name": "OPTIPLEX 3ML INJ",
+        "packing": "3 ML",
+        "image": ""
+      },
+      {
+        "name": "PAITAWIN 1ML INJ",
+        "packing": "1ML",
+        "image": ""
+      },
+      {
+        "name": "PIPZOTAC 4.5 INJ",
+        "packing": "4.5",
+        "image": ""
+      },
+      {
+        "name": "TRIMIDOL 2ML",
+        "packing": "2ML",
+        "image": ""
       }
     ]
   },
@@ -1167,7 +1382,7 @@
       {
         "name": "BIPOSODINE PLUS 10 % 500ML",
         "packing": "500ML",
-        "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/BIPOSODINE_PLUS_10_500ML.png" 
+        "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/BIPOSODINE_PLUS_10_500ML.png"
       },
       {
         "name": "CREPE BANDAGE 15CM/4M",
@@ -1182,6 +1397,41 @@
       {
         "name": "GAUZ SWAB 10*10",
         "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "BIPSODIN 7.5% SCRUB 100ML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "BIPSODINE SCRUB 7.5%",
+        "packing": "500ML",
+        "image": ""
+      },
+      {
+        "name": "CREPE BANDAGE 10CM/4M BIPSON",
+        "packing": "4INCN",
+        "image": ""
+      },
+      {
+        "name": "PAPER STICKING 7.5CM (BIPORE TAPE)",
+        "packing": "7.5CM/9M",
+        "image": ""
+      },
+      {
+        "name": "PAPER STIKING (BIPORE TAPE)2.5CM",
+        "packing": "2.5CM/9M",
+        "image": ""
+      },
+      {
+        "name": "BACTIGRASS 10*10*",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "MOP ABD X-RAY PAD 25CM/40M",
+        "packing": "EACH",
         "image": ""
       }
     ]
@@ -1229,6 +1479,21 @@
         "name": "SN 4259 TRUGUT NO .1",
         "packing": "1",
         "image": "https://raw.githubusercontent.com/maharajenterpriseslatur-dotcom/maharaj-v2/main/images/SN_4259_TRUGUT_NO1.png"
+      },
+      {
+        "name": "VICRYL PLUS NO.1 2421",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "VICRYL PLUS2-0/2382VP",
+        "packing": "EACH",
+        "image": ""
+      },
+      {
+        "name": "VICRYL-3-0 NW2495",
+        "packing": "3-0",
+        "image": ""
       }
     ]
   },
@@ -1297,18 +1562,6 @@
   },
   {
     "id": 29,
-    "company": "BIPSON SURGICAL PVT",
-    "logo": "",
-    "items": [
-      {
-        "name": "BACTIGRASS 10*10*",
-        "packing": "1",
-        "image": ""
-      }
-    ]
-  },
-  {
-    "id": 30,
     "company": "FDC",
     "logo": "",
     "items": [
@@ -1361,11 +1614,36 @@
         "name": "FLEMICLAV 625 TAB",
         "packing": "10T",
         "image": ""
+      },
+      {
+        "name": "ELECTRAL POWDER 4.4G",
+        "packing": "4.4G",
+        "image": ""
+      },
+      {
+        "name": "ENEREZAL LIQUID 500ML",
+        "packing": "500ML",
+        "image": ""
+      },
+      {
+        "name": "ZIFI-CV 100DRY SYO 30ML",
+        "packing": "30ML",
+        "image": ""
+      },
+      {
+        "name": "ZIFI-CV 100DT TAB",
+        "packing": "10T",
+        "image": ""
+      },
+      {
+        "name": "ZIFI-LBX NEO TAB",
+        "packing": "10T",
+        "image": ""
       }
     ]
   },
   {
-    "id": 31,
+    "id": 30,
     "company": "H & H",
     "logo": "",
     "items": [
@@ -1383,11 +1661,46 @@
         "name": "DERMADEW FACE WASH",
         "packing": "100ML",
         "image": ""
+      },
+      {
+        "name": "CLEARGEL 20GM",
+        "packing": "20GM",
+        "image": ""
+      },
+      {
+        "name": "DERMADEW ALOE CREAM 50GM",
+        "packing": "50GM",
+        "image": ""
+      },
+      {
+        "name": "DERMADEW ALOE LOTION 50ML",
+        "packing": "50ML",
+        "image": ""
+      },
+      {
+        "name": "DERMADEW BABY PLUS SOAP",
+        "packing": "75GM",
+        "image": ""
+      },
+      {
+        "name": "DERMADEW SOAP",
+        "packing": "75GM",
+        "image": ""
+      },
+      {
+        "name": "TRETIN 0.025%",
+        "packing": "30GM",
+        "image": ""
+      },
+      {
+        "name": "TRETIN 0.05",
+        "packing": "30GM",
+        "image": ""
       }
     ]
   },
   {
-    "id": 32,
+    "id": 31,
     "company": "HAIDEN",
     "logo": "",
     "items": [
@@ -1409,7 +1722,7 @@
     ]
   },
   {
-    "id": 33,
+    "id": 32,
     "company": "HMD",
     "logo": "",
     "items": [
@@ -1527,11 +1840,41 @@
         "name": "SPINAL NEEDLE 25 (TOP)",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "DISPOVAN 3ML (HMD)",
+        "packing": "3ML",
+        "image": ""
+      },
+      {
+        "name": "KIT KATH 20 NO CANNULA",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "KIT KATH 24 NO CANNULA",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "SURGICAL BLADE 11",
+        "packing": "11NO",
+        "image": ""
+      },
+      {
+        "name": "SURGICAL BLADE 15",
+        "packing": "15NO",
+        "image": ""
+      },
+      {
+        "name": "SURGICAL BLADE NO.22",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 34,
+    "id": 33,
     "company": "JNS",
     "logo": "",
     "items": [
@@ -1548,7 +1891,7 @@
     ]
   },
   {
-    "id": 35,
+    "id": 34,
     "company": "LABORATE",
     "logo": "",
     "items": [
@@ -1560,7 +1903,7 @@
     ]
   },
   {
-    "id": 36,
+    "id": 35,
     "company": "LIFETIME",
     "logo": "",
     "items": [
@@ -1572,7 +1915,7 @@
     ]
   },
   {
-    "id": 37,
+    "id": 36,
     "company": "M H T",
     "logo": "",
     "items": [
@@ -1584,7 +1927,7 @@
     ]
   },
   {
-    "id": 38,
+    "id": 37,
     "company": "MANKIND",
     "logo": "",
     "items": [
@@ -1596,7 +1939,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 38,
     "company": "MEDITECH",
     "logo": "",
     "items": [
@@ -1604,11 +1947,16 @@
         "name": "NEBULIZER MASCHINE  MEDITECH",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "PULSE OXIMETER MEDITECH",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 40,
+    "id": 39,
     "company": "MICROTEK",
     "logo": "",
     "items": [
@@ -1625,7 +1973,7 @@
     ]
   },
   {
-    "id": 41,
+    "id": 40,
     "company": "NEON",
     "logo": "",
     "items": [
@@ -1778,11 +2126,91 @@
         "name": "VASOCON INJ",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "ANAWIN 0.5% 20ML",
+        "packing": "20ML",
+        "image": ""
+      },
+      {
+        "name": "ARTACIL 2.5 ML INJ",
+        "packing": "2.5ML",
+        "image": ""
+      },
+      {
+        "name": "CLAMINE 4ML INJ",
+        "packing": "4ML",
+        "image": ""
+      },
+      {
+        "name": "DOTAMIN 5ML INJ",
+        "packing": "5ML",
+        "image": ""
+      },
+      {
+        "name": "JUSTIN-AQ INJ",
+        "packing": "75MG",
+        "image": ""
+      },
+      {
+        "name": "LOXICARD 2% 50ML",
+        "packing": "50ML",
+        "image": ""
+      },
+      {
+        "name": "MEZOLAM 10ML INJ",
+        "packing": "10ML",
+        "image": ""
+      },
+      {
+        "name": "MUCYST 5ML INJ",
+        "packing": "5ML",
+        "image": ""
+      },
+      {
+        "name": "NEOCLOVIR 500 INJ",
+        "packing": "20ML",
+        "image": ""
+      },
+      {
+        "name": "NEOROF (PROPOFOL) 20ML INJ",
+        "packing": "20ML",
+        "image": ""
+      },
+      {
+        "name": "NEOVAC-10MG INJ",
+        "packing": "10MG",
+        "image": ""
+      },
+      {
+        "name": "NETICOL INJ",
+        "packing": "5*2",
+        "image": ""
+      },
+      {
+        "name": "REVERSEE 2ML INJ",
+        "packing": "2ML",
+        "image": ""
+      },
+      {
+        "name": "SODAC-25ML INHJ",
+        "packing": "25ML",
+        "image": ""
+      },
+      {
+        "name": "SOSRANE 100 ML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "SUCOL 10ML INJ",
+        "packing": "10ML",
+        "image": ""
       }
     ]
   },
   {
-    "id": 42,
+    "id": 41,
     "company": "NOBAL HYGEIN LIMITED",
     "logo": "",
     "items": [
@@ -1790,11 +2218,16 @@
         "name": "TEDDY B.D. (SMALL)",
         "packing": "S",
         "image": ""
+      },
+      {
+        "name": "TEDDY WIPES",
+        "packing": "72PIC",
+        "image": ""
       }
     ]
   },
   {
-    "id": 43,
+    "id": 42,
     "company": "NULIFE",
     "logo": "",
     "items": [
@@ -1812,11 +2245,21 @@
         "name": "GLOVES NO7/12",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "ORTHO MICRO OPTIC 7 NO",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "ORTHO MICRO OPTIC 7.5",
+        "packing": "7.5",
+        "image": ""
       }
     ]
   },
   {
-    "id": 44,
+    "id": 43,
     "company": "ONE DRIP",
     "logo": "",
     "items": [
@@ -1843,7 +2286,7 @@
     ]
   },
   {
-    "id": 45,
+    "id": 44,
     "company": "OSG",
     "logo": "",
     "items": [
@@ -1855,7 +2298,7 @@
     ]
   },
   {
-    "id": 46,
+    "id": 45,
     "company": "OTHER",
     "logo": "",
     "items": [
@@ -1973,11 +2416,56 @@
         "name": "RAZOR",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "ENEMA 100ML",
+        "packing": "100ML",
+        "image": ""
+      },
+      {
+        "name": "ENOPHAR-60 INJ",
+        "packing": "60",
+        "image": ""
+      },
+      {
+        "name": "ESOMECAN 40MG INJ",
+        "packing": "40",
+        "image": ""
+      },
+      {
+        "name": "GAUZ COTTON 100CM/16",
+        "packing": "100",
+        "image": ""
+      },
+      {
+        "name": "PAPER STICKING 12ROLL(LEUKOPLAST)",
+        "packing": "12ROLL",
+        "image": ""
+      },
+      {
+        "name": "PAPER STICKING 3ROLL (LEUKOPLAST)",
+        "packing": "3ROLL",
+        "image": ""
+      },
+      {
+        "name": "SOFT ROLL 10CM 3M",
+        "packing": "10CM",
+        "image": ""
+      },
+      {
+        "name": "SOFT ROLL 15CM",
+        "packing": "15CM",
+        "image": ""
+      },
+      {
+        "name": "WALKER MS",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 47,
+    "id": 46,
     "company": "POLYMED",
     "logo": "",
     "items": [
@@ -1988,11 +2476,6 @@
       },
       {
         "name": "3 WAY 10CM (POLYMED)",
-        "packing": "1",
-        "image": ""
-      },
-      {
-        "name": "3 WAY 10CM POLYMED",
         "packing": "1",
         "image": ""
       },
@@ -2165,11 +2648,31 @@
         "name": "UROMETER POLYMED",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "APRON DISPOSABLE",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "DOUBLE LUMAN HD CATHER",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "NEB MASK CHILD",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "TRIPAL LUMAN HD CATEHER",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 48,
+    "id": 47,
     "company": "RANBAXY",
     "logo": "",
     "items": [
@@ -2186,7 +2689,7 @@
     ]
   },
   {
-    "id": 49,
+    "id": 48,
     "company": "RELIANCE LIFE SCIENCES",
     "logo": "",
     "items": [
@@ -2198,7 +2701,7 @@
     ]
   },
   {
-    "id": 50,
+    "id": 49,
     "company": "ROMSONS",
     "logo": "",
     "items": [
@@ -2221,11 +2724,16 @@
         "name": "WIPAX",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "NEBULIZER MASK ROMSON",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 51,
+    "id": 50,
     "company": "SACHIN PARENTERAL PVT",
     "logo": "",
     "items": [
@@ -2313,11 +2821,16 @@
         "name": "SAFEPORT RL 500ML",
         "packing": "500ML",
         "image": ""
+      },
+      {
+        "name": "SAFEPORT NS 1 LTR",
+        "packing": "1000ML",
+        "image": ""
       }
     ]
   },
   {
-    "id": 52,
+    "id": 51,
     "company": "SAMARTH LIFE SCIENCES PVT.LTD",
     "logo": "",
     "items": [
@@ -2330,11 +2843,26 @@
         "name": "CAPRIN 5000 INJ",
         "packing": "EACH",
         "image": ""
+      },
+      {
+        "name": "CAPRIN 25000IU INJ",
+        "packing": "25000IU",
+        "image": ""
+      },
+      {
+        "name": "LOWCAP 40MG INJ",
+        "packing": "40MG",
+        "image": ""
+      },
+      {
+        "name": "LOWCAP 60MG INJ",
+        "packing": "1",
+        "image": ""
       }
     ]
   },
   {
-    "id": 53,
+    "id": 52,
     "company": "TYNOR",
     "logo": "",
     "items": [
@@ -2467,11 +2995,21 @@
         "name": "WRIST WRAP UNI",
         "packing": "1",
         "image": ""
+      },
+      {
+        "name": "FINGER COT (M)",
+        "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "KNEE BRACE LONG TYPE LARGE",
+        "packing": "L",
+        "image": ""
       }
     ]
   },
   {
-    "id": 54,
+    "id": 53,
     "company": "V D SAFE",
     "logo": "",
     "items": [
@@ -2523,6 +3061,154 @@
       {
         "name": "WIPES V-D SAFE",
         "packing": "1",
+        "image": ""
+      },
+      {
+        "name": "EXAM GLOVES-M 100S VDSAFE",
+        "packing": "100S",
+        "image": ""
+      },
+      {
+        "name": "SURGICAL BLADE 11 NO VD- SAFE",
+        "packing": "1",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "company": "ALKEM",
+    "logo": "",
+    "items": [
+      {
+        "name": "CLAVAM 625 MG TAB",
+        "packing": "10TAB",
+        "image": ""
+      },
+      {
+        "name": "ENZOFLAM TAB",
+        "packing": "10TAB",
+        "image": ""
+      },
+      {
+        "name": "GEMCAL",
+        "packing": "15CAP",
+        "image": ""
+      },
+      {
+        "name": "ONDEM MD 4MG TAB",
+        "packing": "10TAB",
+        "image": ""
+      },
+      {
+        "name": "PAN -40 TAB",
+        "packing": "15TAB",
+        "image": ""
+      },
+      {
+        "name": "PAN D-CAP",
+        "packing": "15 CAP",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "company": "FOURRTS",
+    "logo": "",
+    "items": [
+      {
+        "name": "NEFROSAVE TAB",
+        "packing": "15TAB",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "company": "HETERO HEALTHCARE",
+    "logo": "",
+    "items": [
+      {
+        "name": "RIFGURD 400",
+        "packing": "15",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "company": "IPCA",
+    "logo": "",
+    "items": [
+      {
+        "name": "ZERODOL SP TAB",
+        "packing": "10TAB",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "company": "JANSSEN",
+    "logo": "",
+    "items": [
+      {
+        "name": "ULTRACET TAB",
+        "packing": "15TAB",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "company": "MACLEODS PHARMA",
+    "logo": "",
+    "items": [
+      {
+        "name": "DEFCORT 6MG TAB",
+        "packing": "10TAB",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "company": "PNG",
+    "logo": "",
+    "items": [
+      {
+        "name": "EVION 400MG CAP",
+        "packing": "20CAP",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "company": "SUNPHARMA",
+    "logo": "",
+    "items": [
+      {
+        "name": "PANTOCID 40MG TAB",
+        "packing": "15TAB",
+        "image": ""
+      },
+      {
+        "name": "PANTOCID DSR CAP",
+        "packing": "15CAP",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "company": "TROIKAA SPECTRA",
+    "logo": "",
+    "items": [
+      {
+        "name": "DYNAPAR AQ INJ 1ML",
+        "packing": "1ML",
         "image": ""
       }
     ]
